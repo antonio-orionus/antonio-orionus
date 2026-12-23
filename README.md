@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://orionus.dev"><img src="https://img.shields.io/badge/orionus.dev-0c0c16?style=for-the-badge&logo=googlechrome&logoColor=9dbcff" alt="orionus.dev"></a>
   <a href="https://x.com/antonio_orionus"><img src="https://img.shields.io/badge/@antonio__orionus-0c0c16?style=for-the-badge&logo=x&logoColor=white" alt="X: @antonio_orionus"></a>
-  <a href="https://github.com/antonio-orionus/Arroxy/releases"><img src="https://img.shields.io/github/downloads/antonio-orionus/Arroxy/total?style=for-the-badge&label=Arroxy%20downloads&color=1f69ff&labelColor=0c0c16" alt="Arroxy downloads"></a>
+  <a href="https://github.com/Arroxy/Arroxy/releases"><img src="https://img.shields.io/github/downloads/Arroxy/Arroxy/total?style=for-the-badge&label=Arroxy%20downloads&color=1f69ff&labelColor=0c0c16" alt="Arroxy downloads"></a>
 </p>
 
 ## ✦ Flagship
@@ -13,37 +13,31 @@
 <table>
   <tr>
     <td width="52%">
-      <a href="https://github.com/antonio-orionus/Arroxy">
-        <img src="https://raw.githubusercontent.com/antonio-orionus/Arroxy/main/build/Main-screenshot.png" alt="Arroxy main window">
+      <a href="https://github.com/Arroxy/Arroxy">
+        <img src="https://raw.githubusercontent.com/Arroxy/Arroxy/main/docs/readme/explore-dark.webp" alt="Arroxy: Explore on a channel's page">
       </a>
     </td>
     <td>
-      <h3><a href="https://github.com/antonio-orionus/Arroxy">Arroxy</a></h3>
-      A free, open-source video downloader for Windows, macOS and Linux, built on yt-dlp.
+      <h3><a href="https://github.com/Arroxy/Arroxy">Arroxy</a></h3>
+      A free, open-source downloader for YouTube and thousands of other sites, on Windows, macOS and Linux.
       <br><br>
-      ▸ YouTube + 2000 other sites<br>
-      ▸ 4K, 1080p60, HDR, playlists, channels, subtitles<br>
-      ▸ No ads, no tracking, no login<br>
-      ▸ 30 languages
+      ▸ Videos, music, pictures, galleries and manga<br>
+      ▸ Up to 8K HDR with Dolby audio; playlists, channels, subtitles<br>
+      ▸ Built-in browser with sign-in, a command line, and MCP for your AI agent<br>
+      ▸ No ads, no account, no paid tier
       <br><br>
-      <a href="https://github.com/antonio-orionus/Arroxy/stargazers"><img src="https://img.shields.io/github/stars/antonio-orionus/Arroxy?style=flat-square&logo=github&color=1f69ff&labelColor=0c0c16" alt="Stars"></a>
-      <a href="https://github.com/antonio-orionus/Arroxy/releases/latest"><img src="https://img.shields.io/github/v/release/antonio-orionus/Arroxy?style=flat-square&logo=rocket&color=c46bf7&labelColor=0c0c16" alt="Latest release"></a>
+      <a href="https://arroxy.com">arroxy.com</a>
+      <br><br>
+      <a href="https://github.com/Arroxy/Arroxy/stargazers"><img src="https://img.shields.io/github/stars/Arroxy/Arroxy?style=flat-square&logo=github&color=1f69ff&labelColor=0c0c16" alt="Stars"></a>
+      <a href="https://github.com/Arroxy/Arroxy/releases/latest"><img src="https://img.shields.io/github/v/release/Arroxy/Arroxy?style=flat-square&logo=rocket&color=c46bf7&labelColor=0c0c16" alt="Latest release"></a>
     </td>
   </tr>
 </table>
 
-## ✦ The yt-dlp toolkit
-
-Pieces I pulled out of Arroxy and published on their own:
-
-| Package | npm | What it does |
-|---|---|---|
-| [**yt&#8209;dlp&#8209;bridge**](https://www.npmjs.com/package/yt-dlp-bridge) | [![npm](https://img.shields.io/npm/v/yt-dlp-bridge?style=flat-square&logo=npm&label=&color=1f69ff&labelColor=0c0c16)](https://www.npmjs.com/package/yt-dlp-bridge) | TypeScript toolkit for safe yt-dlp command planning, argv generation, execution, parsing and structured errors. |
-| [**ytdlp&#8209;errors**](https://github.com/antonio-orionus/yt-dlp-errors) | [![npm](https://img.shields.io/npm/v/ytdlp-errors?style=flat-square&logo=npm&label=&color=1f69ff&labelColor=0c0c16)](https://www.npmjs.com/package/ytdlp-errors) | Turns yt-dlp stderr into a closed set of error kinds (`botBlock`, `rateLimit`, `geoBlocked`, `drmProtected`, …). Zero deps, snapshot-tested against upstream. |
-
 ## ✦ Also in orbit
 
 - [**url-sanitize**](https://github.com/antonio-orionus/url-sanitize): strips tracking parameters and unwraps tracking redirects. A ClearURLs-compatible library and CLI for JS, Rust, Python and CI.
+- [**magsafe-dim**](https://github.com/antonio-orionus/magsafe-dim): turns off the MagSafe charging LED on MacBook Pro and MacBook Air. A free, open-source macOS app.
 - [**anki-macos-native**](https://github.com/antonio-orionus/anki-macos-native): makes Anki look like a native macOS 27 app, with a unified toolbar, Liquid Glass controls and inset grouped lists.
 - [**skills**](https://github.com/antonio-orionus/skills): agent skills for Claude Code, Codex, Cursor, Copilot and 20+ other coding agents.
 - [**awesome-video-downloaders**](https://github.com/antonio-orionus/awesome-video-downloaders): a curated list of apps for downloading video and audio.
