@@ -15,6 +15,26 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      # Installers alone: shields.io's total also counts the small files every
+      # installed copy fetches to look for an update. If counting fails, the
+      # last number stays. First, since the next step's dist belongs to root.
+      - name: Count Arroxy's installer downloads
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p dist
+          count() {
+            gh api --paginate 'repos/Arroxy/Arroxy/releases?per_page=100' \
+              --jq '.[].assets[] | select(.name | test("\\.(exe|dmg|AppImage|flatpak|tar\\.gz|zip)$")) | .download_count' |
+              awk '{ n += $1 } END { if (n < 1000) exit 1
+                printf "{\"schemaVersion\":1,\"label\":\"Arroxy downloads\",\"message\":\"%s\",\"color\":\"1f69ff\",\"labelColor\":\"0c0c16\",\"cacheSeconds\":3600}\n", (n < 1e6 ? int(n / 1e3) "k" : sprintf("%.1fM", int(n / 1e5) / 10)) }'
+          }
+          count > dist/arroxy-downloads.json ||
+            curl -fsS --retry 3 -o dist/arroxy-downloads.json \
+              "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/output/arroxy-downloads.json"
+          cat dist/arroxy-downloads.json
+
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
